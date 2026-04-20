@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SpaceSignal AI – Radio Signal Analyzer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🌌 SpaceSignal AI</h1>
+      <p>Radio Signal Analyzer for Amateur Astronomy</p>
+    </header>
+
+    <main>
+      <section class="controls">
+        <div class="upload-section">
+          <input type="file" id="signalFile" accept=".txt,.json" style="display:none;">
+          <button id="uploadBtn">📁 Upload Signal File</button>
+          <button id="simulateBtn">🎲 Simulate Signal</button>
+        </div>
+        <div class="status" id="status">Ready to analyze...</div>
+      </section>
+
+      <section class="visualization">
+        <canvas id="spectrumCanvas" width="800" height="300"></canvas>
+      </section>
+
+      <section class="results" id="results" style="display:none;">
+        <h2>Analysis Results</h2>
+        <div id="resultContent"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Credits: Jayaditya Malviya | For amateur radio astronomy</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
